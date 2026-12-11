@@ -6,6 +6,7 @@
   /* colours */
   --clr-ink: #222;
   --clr-blue: #042d93;
+  --clr-blue-tint-75: #4362ae;
   --clr-pink: #f7d5ca;
   --clr-slate-light: #becdd0;
   --clr-slate: #63737e;
@@ -977,11 +978,11 @@ h1.content-col:has(+ *) .heading--lg {
 }
 
 .button--secondary {
-  border-color: rgb(from var(--button-text) r g b / 40%);
+  border-color: var(--clr-blue-tint-75);
 }
 
 .button--secondary::before {
-  background: rgb(from var(--button-text) r g b / 40%);
+  background: var(--clr-blue-tint-75);
 }
 
 .content__header {
